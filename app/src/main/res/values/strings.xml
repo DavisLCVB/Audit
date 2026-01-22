@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Audit</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Sistema de Auditoría</string>
+    <string name="login_subtitle">Ingrese sus credenciales</string>
+    <string name="username_hint">Usuario</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Ingresar</string>
+    <string name="login_error">Credenciales incorrectas</string>
+    <string name="login_success">Acceso concedido</string>
+
+    <!-- Dashboard Screen -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_welcome">Módulo de Auditoría Activo</string>
+    <string name="scan_button">Escanear Sistema</string>
+    <string name="advanced_config_button">Configuración Avanzada</string>
+    <string name="scanning_message">Escaneando sistema…</string>
+    <string name="access_denied_title">Acceso Denegado</string>
+    <string name="access_denied_message">No tiene permisos para acceder a esta función.</string>
+    <string name="ok_button">Aceptar</string>
+    <string name="logout_button">Cerrar Sesión</string>
+
+    <!-- Debug Screen -->
+    <string name="debug_title">Debug Console</string>
+    <string name="debug_access_granted">Acceso a Base de Datos de Auditoría Concedido</string>
+    <string name="debug_info">Información sensible del sistema</string>
+    <string name="debug_db_status">Estado DB: Conectado</string>
+    <string name="debug_records">Registros: 15,847</string>
+    <string name="debug_last_audit">Última auditoría: 2026-01-15</string>
+
+    <!-- VULNERABILITY #3: Exposed API Debug Token -->
+    <string name="api_debug_token">EF-9900-X-AUDIT-LOCAL-DEBUG</string>
+    <string name="api_endpoint">https://audit-api.internal.grupo01.com/v1</string>
+    <string name="db_connection_string">jdbc:mysql://192.168.1.100:3306/audit_db</string>
+</resources>
